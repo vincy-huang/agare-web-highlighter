@@ -4,7 +4,7 @@ A Safari extension for you to freely highlight and note whatever you want. Highl
 
 ## Install (Mac)
 
-Same steps as [the Pages site](https://yvinc.github.io/agare-web-highlighter/). Download **[Agare.app.zip](https://github.com/yvinc/agare-web-highlighter/releases/latest/download/Agare.app.zip)** from [Releases](https://github.com/yvinc/agare-web-highlighter/releases/latest).
+Same steps as [the Pages site](https://yvinc.github.io/agare-web-highlighter/). Download **[Agare.app.zip](https://github.com/yvinc/agare-web-highlighter/releases/latest/download/Agare.app.zip)** from [Releases](https://github.com/vincy-huang/agare-web-highlighter/releases/tag/v1.1.5).
 
 1. **Privacy & Security**  
    Unzip the latest release and drag Agare into Applications. Double-click it. If Mac says it can’t be opened: **System Settings → Privacy & Security**, scroll to the bottom, click **Open Anyway**, confirm, then open Agare again.
